@@ -1,0 +1,40 @@
+body {
+    background: linear-gradient(to right, #0078D7, #00B294);
+    font-family: 'Roboto', sans-serif;
+    color: white;
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+h1 {
+    font-size: 2.5em;
+}
+
+img {
+    max-width: 50%;
+    height: auto;
+    border: 5px solid white;
+}
+
+footer {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.microsoft-link {
+    color: white;
+    text-decoration: none;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.microsoft-link:hover {
+    opacity: 1;
+}
